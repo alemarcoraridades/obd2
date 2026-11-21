@@ -128,7 +128,7 @@ export default function Home() {
             <a href="#como-funciona" onClick={closeMenu}>Como funciona</a>
             <a href="#degustacao" onClick={closeMenu}>Degustação P0171</a>
             <a href="#correlacoes" onClick={closeMenu}>Códigos relacionados</a>
-            <a className="nav-cta" href="#download" onClick={closeMenu}>Status do app <ArrowRight size={15} /></a>
+            <a className="nav-cta" href="#download" onClick={closeMenu}>Baixar Grátis<ArrowRight size={15} /></a>
           </nav>
         </div>
       </header>
@@ -302,8 +302,12 @@ export default function Home() {
       <section className="download-section" id="download">
         <div className="page-shell download-panel">
           <div className="download-icon"><Download size={22} /></div>
-          <div className="download-copy"><div className="eyebrow eyebrow--light"><span className="eyebrow-number">04</span> DISPONIBILIDADE DO APP</div><h2>O AleMarco OBD2 ainda não foi publicado.</h2><p>Quando houver um link oficial de download, ele estará disponível aqui. Enquanto isso, experimente a análise gratuita do P0171.</p></div>
-          <a className="button button-primary" href="#degustacao">Experimentar a prévia <ArrowRight size={17} /></a>
+          <div className="download-copy"><div className="eyebrow eyebrow--light"><span className="eyebrow-number">04</span> DISPONÍVEL NO GOOGLE PLAY</div><h2>Baixe o AleMarco OBD2 para Android.</h2><p>Leia códigos de falha via OBD2 e explore análises informativas. A prévia gratuita do P0171 continua disponível nesta página.</p></div>
+          <div className="download-actions">
+            <a className="play-store-badge" href="https://play.google.com/store/apps/details?id=com.alemarco.obd2" target="_blank" rel="noopener noreferrer" aria-label="Baixar AleMarco OBD2 no Google Play">
+              <img src="/google-play-badge-pt-br.png" alt="Disponível no Google Play" width="646" height="250" />
+            </a>
+          </div>
         </div>
       </section>
 
@@ -313,6 +317,7 @@ export default function Home() {
             <span className="brand-mark"><img src="/icon.png" alt="" /></span>
             <span className="brand-name">AleMarco <b>OBD2</b></span></a>
           <p>Leitura OBD2 com análise e correlação de códigos.</p>
+          <a className="privacy-link" href="/privacidade.html">Política de Privacidade</a>
           <span className="footer-note"><ShieldCheck size={14} /> Conteúdo informativo</span>
           <a className="back-to-top" href="#inicio" aria-label="Voltar ao topo"><ArrowDown size={16} /></a>
         </div>
