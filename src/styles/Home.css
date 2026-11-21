@@ -195,6 +195,10 @@
 .download-copy .eyebrow { font-size: 8px; }
 .download-copy h2 { margin-top: 7px; font-size: 22px; letter-spacing: -.04em; }
 .download-copy p { margin: 7px 0 0; color: #9ba6b3; font-size: 11px; line-height: 1.6; }
+.download-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.play-store-badge { display: inline-flex; flex: 0 0 auto; align-items: center; border-radius: 7px; }
+.play-store-badge img { display: block; width: 172px; height: auto; }
+.play-store-badge:focus-visible { outline: 2px solid var(--yellow); outline-offset: 4px; }
 .site-footer { border-top: 1px solid var(--line); background: #080b10; }
 .footer-inner { display: flex; min-height: 78px; align-items: center; gap: 20px; }
 .brand-lockup--footer .brand-mark { width: 31px; height: 31px; border-radius: 9px; }
@@ -300,7 +304,9 @@
   .download-copy { flex-basis: calc(100% - 62px); }
   .download-copy h2 { font-size: 18px; }
   .download-copy p { font-size: 10px; }
-  .download-panel > .button-primary { width: 100%; }
+  .download-actions { width: 100%; flex-direction: column; align-items: stretch; }
+  .play-store-badge { align-self: center; }
+  .download-actions .button { width: 100%; }
   .footer-inner { min-height: 74px; flex-wrap: wrap; gap: 10px 15px; padding-block: 15px; }
   .footer-inner > p { flex-basis: calc(100% - 170px); font-size: 8px; }
   .footer-note { margin-left: 0; font-size: 8px; }
