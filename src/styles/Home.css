@@ -316,3 +316,15 @@
 @media (prefers-reduced-motion: reduce) {
   .obd2-site *, .obd2-site *::before, .obd2-site *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+/* Biblioteca de códigos (links para as páginas estáticas) */
+.full-page-link { margin: 16px 0 0; }
+.codes-section { background: var(--bg); }
+.codes-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.codes-card { display: block; height: 100%; border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; background: var(--surface); transition: border-color .2s ease, transform .2s ease; }
+.codes-card:hover { border-color: rgba(255, 212, 0, .5); transform: translateY(-2px); }
+.codes-card b { display: block; color: var(--red); font-family: 'DM Mono', monospace; font-size: 28px; font-weight: 500; letter-spacing: -.05em; }
+.codes-card strong { display: block; margin-top: 6px; font-size: 14px; line-height: 1.4; }
+.codes-card span { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; color: var(--yellow); font-size: 11px; font-weight: 700; }
+.codes-all { margin: 22px 0 0; }
+

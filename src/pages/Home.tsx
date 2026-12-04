@@ -56,6 +56,16 @@ const checks = [
 
 const relatedCodes = ["P2187", "P0101", "P0087", "P0300"];
 
+// Páginas de código geradas no build (scripts/gerar-paginas.mjs). Ao adicionar um código em src/data/codigos.json, acrescente aqui.
+const codePages = [
+  { code: "P0171", slug: "p0171", name: "Mistura pobre" },
+  { code: "P0300", slug: "p0300", name: "Falha de ignição aleatória ou em vários cilindros" },
+  { code: "P0301", slug: "p0301", name: "Falha de ignição no cilindro 1" },
+  { code: "P0420", slug: "p0420", name: "Eficiência do catalisador abaixo do limite" },
+  { code: "P0442", slug: "p0442", name: "Vazamento pequeno no sistema de emissões evaporativas" },
+];
+const codePageBySlug = new Map(codePages.map((c) => [c.code, c.slug]));
+
 function PreviewContent({ activeTab }: { activeTab: PreviewTab }) {
   if (activeTab === "meaning") {
     return (
@@ -128,6 +138,7 @@ export default function Home() {
             <a href="#como-funciona" onClick={closeMenu}>Como funciona</a>
             <a href="#degustacao" onClick={closeMenu}>Degustação P0171</a>
             <a href="#correlacoes" onClick={closeMenu}>Códigos relacionados</a>
+            <a href="/codigos/">Códigos de falha</a>
             <a className="nav-cta" href="#download" onClick={closeMenu}>Baixar Grátis<ArrowRight size={15} /></a>
           </nav>
         </div>
@@ -236,12 +247,19 @@ export default function Home() {
               <div className="related-block">
                 <div className="related-heading"><span><Link2 size={16} /> CÓDIGOS RELACIONADOS NESTE EXEMPLO</span><small>ASSOCIAÇÕES DA AMOSTRA</small></div>
                 <div className="related-code-list">
-                  {relatedCodes.map((code) => <span className="related-code" key={code}>{code}<ChevronRight size={13} /></span>)}
+                  {relatedCodes.map((code) => {
+                    const slug = codePageBySlug.get(code);
+                    return slug
+                      ? <a className="related-code" key={code} href={`/${slug}/`}>{code}<ChevronRight size={13} /></a>
+                      : <span className="related-code" key={code}>{code}<ChevronRight size={13} /></span>;
+                  })}
                 </div>
                 <p>Os códigos são apresentados como relacionados para ajudar a observar o conjunto — a interpretação depende da leitura do veículo.</p>
               </div>
             </div>
           </div>
+
+          <p className="full-page-link"><a className="text-link" href="/p0171/">Ver a página completa do P0171 <ArrowRight size={16} /></a></p>
 
           <div className="disclaimer"><ShieldCheck size={19} /><p><strong>Importante:</strong> esta análise é informativa e não representa um diagnóstico definitivo. A confirmação da causa exige avaliação do veículo.</p></div>
         </div>
@@ -299,10 +317,31 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="codes-section section-space" id="codigos">
+        <div className="page-shell">
+          <div className="section-heading">
+            <div><div className="eyebrow"><span className="eyebrow-number">04</span> BIBLIOTECA DE CÓDIGOS</div><h2>Códigos de falha <em>explicados.</em></h2></div>
+            <p>Significado, sintomas, causas possíveis e o que verificar em cada código. Cada um tem a sua página.</p>
+          </div>
+          <ul className="codes-grid">
+            {codePages.map((c) => (
+              <li key={c.code}>
+                <a className="codes-card" href={`/${c.slug}/`}>
+                  <b>{c.code}</b>
+                  <strong>{c.name}</strong>
+                  <span>Ver análise <ArrowRight size={14} /></span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p className="codes-all"><a className="text-link" href="/codigos/">Ver todos os códigos <ArrowRight size={16} /></a></p>
+        </div>
+      </section>
+
       <section className="download-section" id="download">
         <div className="page-shell download-panel">
           <div className="download-icon"><Download size={22} /></div>
-          <div className="download-copy"><div className="eyebrow eyebrow--light"><span className="eyebrow-number">04</span> DISPONÍVEL NO GOOGLE PLAY</div><h2>Baixe o AleMarco OBD2 para Android.</h2><p>Leia códigos de falha via OBD2 e explore análises informativas. A prévia gratuita do P0171 continua disponível nesta página.</p></div>
+          <div className="download-copy"><div className="eyebrow eyebrow--light"><span className="eyebrow-number">05</span> DISPONÍVEL NO GOOGLE PLAY</div><h2>Baixe o AleMarco OBD2 para Android.</h2><p>Leia códigos de falha via OBD2 e explore análises informativas. A prévia gratuita do P0171 continua disponível nesta página.</p></div>
           <div className="download-actions">
             <a className="play-store-badge" href="https://play.google.com/store/apps/details?id=com.alemarco.obd2" target="_blank" rel="noopener noreferrer" aria-label="Baixar AleMarco OBD2 no Google Play">
               <img src="/google-play-badge-pt-br.png" alt="Disponível no Google Play" width="646" height="250" />

@@ -1,0 +1,184 @@
+[
+  {
+    "code": "P0171",
+    "slug": "p0171",
+    "name": "Mistura pobre",
+    "seoTitle": "P0171: mistura pobre, significado, causas e o que verificar",
+    "seoDescription": "O código P0171 indica mistura pobre (excesso de ar ou falta de combustível). Veja sintomas, causas possíveis e verificações iniciais.",
+    "meaning": "A ECU já está acrescentando combustível além do limite e, mesmo assim, a mistura continua pobre.",
+    "meaningNote": "O código é um ponto de partida para investigar o que está acontecendo.",
+    "symptoms": [
+      "Motor falhando ou instável em marcha lenta",
+      "Falta de força, principalmente com turbo",
+      "Consumo maior",
+      "Luz de injeção acesa"
+    ],
+    "causes": [
+      "Entrada de ar falsa (mangueira de vácuo, junta do coletor, respiro do cárter, mangueira do turbo)",
+      "Sensor de fluxo de ar (MAF) sujo ou impreciso",
+      "Pressão de combustível baixa (bomba, filtro, regulador)",
+      "Injetores sujos ou entupidos",
+      "Vazamento no escapamento antes da sonda lambda",
+      "Combustível de má qualidade"
+    ],
+    "checks": [
+      "Procure ruído de ar sugado e mangueiras soltas ou trincadas",
+      "Verifique a vareta de óleo e a tampa de óleo (vedação ruim aumenta a entrada de ar falso)",
+      "Olhe a pressão do coletor em marcha lenta no painel: valor alto indica ar falso",
+      "Limpe ou teste o sensor de fluxo de ar",
+      "Confira a pressão de combustível"
+    ],
+    "related": [
+      "P2187",
+      "P0101",
+      "P0087",
+      "P0300"
+    ]
+  },
+  {
+    "code": "P0300",
+    "slug": "p0300",
+    "name": "Falha de ignição aleatória ou em vários cilindros",
+    "seoTitle": "P0300: falha de ignição aleatória, causas e o que verificar",
+    "seoDescription": "O código P0300 indica falhas de combustão em vários cilindros ou sem cilindro definido. Veja sintomas, causas possíveis e verificações iniciais.",
+    "meaning": "A ECU detectou falhas de combustão, quando o cilindro não queima a mistura direito, em mais de um cilindro ou sem conseguir apontar qual.",
+    "meaningNote": "Se existirem códigos de cilindro específico (P0301, P0302...), eles ajudam a localizar a origem.",
+    "alert": "Se a luz de injeção estiver piscando, a falha é forte e pode danificar o catalisador. Evite acelerar e procure uma oficina.",
+    "symptoms": [
+      "Motor tremendo, principalmente em marcha lenta",
+      "Falta de força e falhas nas acelerações",
+      "Luz de injeção acesa ou piscando",
+      "Consumo maior e partida mais difícil",
+      "Cheiro de combustível não queimado no escapamento"
+    ],
+    "causes": [
+      "Velas desgastadas ou inadequadas",
+      "Bobinas de ignição (ou cabos de vela, nos motores que usam)",
+      "Entrada de ar falsa (mangueiras de vácuo, junta do coletor)",
+      "Injetores sujos ou com defeito",
+      "Pressão de combustível baixa",
+      "Combustível de má qualidade ou contaminado",
+      "Compressão baixa em algum cilindro (válvulas, anéis, junta do cabeçote)",
+      "Falha no sensor de rotação ou de fase"
+    ],
+    "checks": [
+      "Veja se há códigos de cilindro específico (P0301 a P0304): eles mostram onde a falha acontece",
+      "Inspecione as velas: desgaste, depósitos e folga",
+      "Procure ruído de ar sugado e mangueiras soltas ou trincadas",
+      "Lembre se a falha começou depois de um abastecimento",
+      "Em oficina, peça teste de compressão e verificação da pressão de combustível"
+    ],
+    "related": [
+      "P0301",
+      "P0171",
+      "P0420",
+      "P0302"
+    ]
+  },
+  {
+    "code": "P0301",
+    "slug": "p0301",
+    "name": "Falha de ignição no cilindro 1",
+    "seoTitle": "P0301: falha de ignição no cilindro 1, causas e verificações",
+    "seoDescription": "O código P0301 indica que o cilindro 1 não está queimando a mistura corretamente. Veja sintomas, causas possíveis e verificações iniciais.",
+    "meaning": "A ECU detectou que o cilindro 1 não está queimando a mistura corretamente.",
+    "meaningNote": "A numeração dos cilindros muda de motor para motor: confirme qual é o cilindro 1 no seu veículo.",
+    "alert": "Se a luz de injeção estiver piscando, a falha é forte e pode danificar o catalisador. Evite acelerar e procure uma oficina.",
+    "symptoms": [
+      "Motor tremendo, principalmente em marcha lenta",
+      "Falta de força",
+      "Luz de injeção acesa ou piscando",
+      "Cheiro de combustível não queimado"
+    ],
+    "causes": [
+      "Vela do cilindro 1 desgastada ou com defeito",
+      "Bobina de ignição do cilindro 1",
+      "Injetor do cilindro 1 sujo ou com defeito",
+      "Entrada de ar falsa perto do cilindro 1",
+      "Compressão baixa nesse cilindro",
+      "Conector ou chicote com mau contato"
+    ],
+    "checks": [
+      "Identifique qual é o cilindro 1 no manual do seu motor",
+      "Inspecione a vela desse cilindro",
+      "Troque a bobina do cilindro 1 de lugar com a de outro cilindro, apague o código e veja se a falha muda para o outro cilindro (por exemplo, P0302): isso aponta a bobina",
+      "Confira o conector do injetor e da bobina",
+      "Em oficina, peça teste de compressão do cilindro"
+    ],
+    "related": [
+      "P0300",
+      "P0302",
+      "P0303",
+      "P0304"
+    ]
+  },
+  {
+    "code": "P0420",
+    "slug": "p0420",
+    "name": "Eficiência do catalisador abaixo do limite",
+    "seoTitle": "P0420: eficiência do catalisador baixa, causas e verificações",
+    "seoDescription": "O código P0420 indica que o catalisador não está limpando os gases como deveria. Veja sintomas, causas possíveis e verificações antes de trocar a peça.",
+    "meaning": "A ECU comparou as leituras das sondas lambda antes e depois do catalisador e concluiu que ele não está tratando os gases como deveria.",
+    "meaningNote": "O catalisador é caro: confirme sondas e vazamentos antes de pensar em trocá-lo.",
+    "symptoms": [
+      "Luz de injeção acesa, muitas vezes como único sinal",
+      "Perda de rendimento ou consumo um pouco maior, em alguns casos",
+      "Cheiro de enxofre (ovo podre) no escapamento",
+      "Reprovação em inspeção de emissões"
+    ],
+    "causes": [
+      "Catalisador desgastado ou contaminado",
+      "Sonda lambda (antes ou depois do catalisador) com defeito ou lenta",
+      "Vazamento no escapamento perto das sondas",
+      "Falhas de ignição anteriores, que podem danificar o catalisador",
+      "Mistura rica ou pobre por muito tempo"
+    ],
+    "checks": [
+      "Veja se existem outros códigos (ignição, mistura) e resolva esses primeiro",
+      "Procure vazamentos no escapamento: ruído, fuligem nas juntas",
+      "Em oficina com scanner, compare as sondas: a de trás deve oscilar bem menos que a da frente",
+      "Verifique se as sondas lambda estão respondendo normalmente",
+      "Troque o catalisador só depois de descartar sondas e vazamentos"
+    ],
+    "related": [
+      "P0430",
+      "P0171",
+      "P0300",
+      "P0141"
+    ]
+  },
+  {
+    "code": "P0442",
+    "slug": "p0442",
+    "name": "Vazamento pequeno no sistema de emissões evaporativas",
+    "seoTitle": "P0442: vazamento pequeno no sistema EVAP, causas e verificações",
+    "seoDescription": "O código P0442 indica um vazamento pequeno no sistema que captura vapores de combustível. Veja sintomas, causas possíveis e verificações iniciais.",
+    "meaning": "A ECU testou a estanqueidade do sistema que captura os vapores de combustível do tanque e detectou um vazamento pequeno.",
+    "meaningNote": "Costuma ser um problema simples, como a tampa do tanque, mas pode ter outras origens.",
+    "symptoms": [
+      "Luz de injeção acesa, geralmente sem mudança perceptível na condução",
+      "Leve cheiro de combustível perto do tanque, em alguns casos",
+      "Bomba de combustível desarmando ao abastecer, em alguns casos"
+    ],
+    "causes": [
+      "Tampa do tanque mal fechada, danificada ou com a borracha ressecada",
+      "Mangueiras do sistema de vapor trincadas ou soltas",
+      "Válvula de purga ou de ventilação do cânister com defeito",
+      "Cânister saturado ou trincado",
+      "Corrosão no tubo de enchimento do tanque"
+    ],
+    "checks": [
+      "Confira se a tampa do tanque está bem fechada (até ouvir o clique) e se a borracha está em bom estado",
+      "Se a tampa estiver danificada, troque: é a causa mais simples de testar",
+      "Apague o código e use o carro alguns dias: o teste só roda em certas condições e o código pode demorar a voltar",
+      "Olhe as mangueiras visíveis perto do tanque e do cânister",
+      "Em oficina, peça teste de fumaça para localizar o vazamento"
+    ],
+    "related": [
+      "P0455",
+      "P0456",
+      "P0441",
+      "P0446"
+    ]
+  }
+]
